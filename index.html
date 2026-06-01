@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project 1</title>
+    <meta name="google" content="notranslate" />
+    <link rel="shortcut icon" href="assets/favicon.webp" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="script.js"></script>
+  </head>
+  <body>
+<header class="content-grid">
+  <h1>Holographic Masks</h1>
+  <p>Experimenting with some CSS holographic effects, inspired by this guide from Robb Owen: <a href="https://robbowen.digital/wrote-about/css-blend-mode-shaders/" target="_blank">Holograms, light-leaks and how to build CSS-only shaders.</a></p>
+  <p>Unfortunately, this effect relies on <code>background-attachment: fixed;</code> Which doesn't work as expected on iOS Safari.</p>
+  <p>This effect also relies on scrolling over the images, for the gradient & mask to do its thing. So I have increased the margin on both ends of the demo so you should be able to see it fully.</p>
+  <p>TL;DR: Scroll.</p>
+</header>
+
+<main class="content-grid flow">
+  <section>
+    <div class="grid">
+      <div class="cell">
+        <p>Normal Sparrow</p>
+        <img src="assets/sparrow-base.png" alt="Silhouette design of a sparrow sitting on a branch" width="512" class="framed">
+      </div>
+      <div class="cell">
+        <p>Fancy Sparrow ✨</p>
+        <div class="shader framed">
+          <img src="assets/sparrow-base.png" alt="Silhouette design of a sparrow sitting on a branch" width="512">
+          <div class="shader-layer specular gradient-sparrow">
+            <img class="shader-layer mask" src="assets/sparrow-mask.png" alt="" width="300">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <section class="full-width">
+    <div class="shader">
+      <img src="assets/lumon-base.png" alt="The Lumon Drop logo from the TV Show Severance" width="700">
+      <div class="shader-layer specular gradient-lumon">
+        <img class="shader-layer mask" src="assets/lumon-mask.png" alt="" width="700">
+      </div>
+    </div>
+  </section>
+  
+  <section>
+    <div class="grid">
+      <div class="cell">
+        <p>Turtle</p>
+        <div class="shader framed">
+          <img src="assets/turtle-base.png" alt="Silhouette design of a turtle" width="300">
+          <div class="shader-layer specular gradient-turtle">
+            <img class="shader-layer mask" src="assets/turtle-mask.png" alt="" width="300">
+          </div>
+        </div>
+      </div>
+      <div class="cell">
+        <p>Dragonfly</p>
+        <div class="shader framed">
+          <img src="assets/dragonfly-base.png" alt="Silhouette design of a dragonfly" width="512">
+          <div class="shader-layer specular gradient-dragonfly">
+            <img class="shader-layer mask" src="assets/dragonfly-mask.png" alt="" width="512">
+          </div>
+        </div>
+      </div>
+      <div class="cell cell-wide">
+        <p>Beetle</p>
+        <div class="shader">
+          <img src="assets/beetle-base.png" alt="Macro photo close up of a chromatic green beetle on a brown leaf" width="700">
+          <div class="shader-layer specular gradient-beetle">
+            <img class="shader-layer mask" src="assets/beetle-mask.png" alt="" width="700">
+          </div>
+        </div>
+      </div>
+      <div class="cell">
+        <p>Pixel Nanina</p>
+        <div class="shader">
+          <img src="assets/nanina-base.png" alt="Pixelated orange tabby cat design on a lenticular effect background" width="512">
+          <div class="shader-layer specular gradient-nanina">
+            <img class="shader-layer mask" src="assets/nanina-mask.png" alt="" width="512">
+          </div>
+        </div>
+      </div>
+      <div class="cell">
+        <p>Mandala</p>
+        <div class="shader framed">
+          <img src="assets/mandala-base.png" alt="Mandala design which looks like a flower, made symetry patterns" width="512">
+          <div class="shader-layer specular gradient-mandala">
+            <img class="shader-layer mask" src="assets/mandala-mask.png" alt="" width="512">
+          </div>
+        </div>
+      </div>
+      <div class="cell cell-wide">
+        <p>Deer</p>
+        <div class="shader">
+          <img src="assets/deer-base.png" alt="Shadowbox design of multiple SVG layers depicting a deer in a forest scene, set within the outline of a deer" width="1024">
+          <div class="shader-layer specular gradient-deer">
+            <img class="shader-layer mask gradient-sparrow" src="assets/deer-mask.png" alt="" width="1024">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+  </body>
+</html>
